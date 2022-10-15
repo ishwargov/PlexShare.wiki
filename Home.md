@@ -30,5 +30,13 @@ iii) Integration of the modules.
 iv)  Fine-tuning, testing & finalisation of code. 
 ```
 
+### Workflows
+[GitHub](https://github.com/) will be used for version control & development.
+We will be using the below hierarchy:
+
+ - The [main repository](https://github.com/ishwargov/PlexShare) is maintained by the **Leadership Team**.
+ - The repositories immediately down the hierarchy are *direct* forks of the main repository and are maintained by **team leads**.
+ - The repositories further down are *direct forks* of the team leads' repositories and are maintained by the corresponding **team members**.
+
 
 [Azure Boards](https://dev.azure.com/IIT-PKD/Software-Engineering)
