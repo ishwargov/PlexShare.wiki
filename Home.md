@@ -30,7 +30,7 @@ iii) Integration of the modules.
 iv)  Fine-tuning, testing & finalisation of code. 
 ```
 
- - Phase (i)   - Completed ()
+ - Phase (i)   - Completed (you can find detailed specs [here](https://github.com/ishwargov/PlexShare/tree/main/specs))
  - Phase (ii)  - In Progress (ETC: end of October, 2022)
  - Phase (iii) - Upcoming (ETC: early November, 2022)
  - Phase (iv)  - Upcoming (ETC: mid November, 2022)
@@ -73,6 +73,8 @@ Some useful links for coding conventions, best practices, etc:
 ## Project Management
 
 [Link to our project's Azure Boards page](https://dev.azure.com/IIT-PKD/Software-Engineering)
+
+![Boards_Screenshot](https://user-images.githubusercontent.com/67233931/195973639-ca5d533c-ea29-473b-ae48-c74277ad5d7d.PNG)
 
  - We will be using Azure Boards to keep track of the project's various tasks and deadlines. Each module team is assigned an *epic* (main objective), under which child *tasks* (actual work items) are created. 
  - All members are added to the Azure Boards project titled 'Software-Engineering' as *Project Contributors*. Anyone can define tasks for themselves (or other people), although it is primarily the responsibility of the team lead to define tasks and distribute them among their team members. A deadline or an estimated time of completion can also be added to these tasks after discussion with the leads / the leadership.
