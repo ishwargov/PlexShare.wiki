@@ -56,9 +56,13 @@ In particular:
  - Review code before accepting PRs from fellow team leads (and make final decisions).
  - Perform E2E testing.
 
-### Coding Guidelines
-Some useful links for coding conventions, best practices, etc.
- - 
+### Guidelines + Useful Links
+
+Some useful links for coding conventions, best practices, etc:
+ - [C# Coding Conventions - Microsoft](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+ - [Another doc on C# Conventions](https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md)
+ - [Trace Class](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0)
+ - [GitHub PRs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
 ## Project Management
 
