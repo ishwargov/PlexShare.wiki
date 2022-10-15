@@ -10,6 +10,7 @@ On this page, you will find details about:
 
 ### Project Goals
 As mentioned in the introduction, the end goal of the project is to develop a fully functional lab session monitoring application. To achieve this, multiple teams have been formed, each tasked with creating a specific module core to the project:
+```
 1. Networking Team
 2. UX Team
 3. Dashboard Team
@@ -17,6 +18,7 @@ As mentioned in the introduction, the end goal of the project is to develop a fu
 5. Screenshare Team
 6. Whiteboard Team 
 7. Cloud Team
+```
 
 The Leadership Team (comprising of the Project Manager and Technical Architect) is responsible for overseeing the above 7 teams.
 
