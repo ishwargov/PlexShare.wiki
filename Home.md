@@ -5,7 +5,7 @@
 
 On this page, you will find details about:
  - [Project Goals](https://github.com/ishwargov/PlexShare/wiki#project-goals)
- - [Current Processes / Workflows / Guidelines (including Source Depot maintenance)](https://github.com/ishwargov/PlexShare/wiki#workflows-+-guidelines)
+ - [Current Processes / Workflows / Guidelines (including Source Depot maintenance)](https://github.com/ishwargov/PlexShare/wiki#workflows--guidelines)
  - [Project Management Details](https://github.com/ishwargov/PlexShare/wiki#project-management)
 
 ## Project Goals
