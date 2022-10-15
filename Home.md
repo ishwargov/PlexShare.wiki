@@ -6,7 +6,7 @@
 On this page, you will find details about:
  - [Project Goals](https://github.com/ishwargov/PlexShare/wiki#project-goals)
  - [Current Processes / Workflows / Guidelines (including Source Depot maintenance)](https://github.com/ishwargov/PlexShare/wiki#workflows)
- - Project Management Details
+ - [Project Management Details](https://github.com/ishwargov/PlexShare/wiki#project-management-details)
 
 ## Project Goals
 As mentioned in the introduction, the end goal of the project is to develop a fully functional lab session monitoring application. To achieve this, multiple teams have been formed, each tasked with creating a specific module core to the project:
@@ -56,5 +56,7 @@ In particular:
 
 ### Leadership
  - Review code before accepting PRs from fellow team leads (and make final decisions).
+
+## Project Management Details
 
 [Azure Boards](https://dev.azure.com/IIT-PKD/Software-Engineering)
