@@ -30,6 +30,11 @@ iii) Integration of the modules.
 iv)  Fine-tuning, testing & finalisation of code. 
 ```
 
+ - Phase (i)   - Completed ()
+ - Phase (ii)  - In Progress (ETC: end of October, 2022)
+ - Phase (iii) - Upcoming (ETC: early November, 2022)
+ - Phase (iv)  - Upcoming (ETC: mid November, 2022)
+
 ## Workflows + Guidelines
 [GitHub](https://github.com/) will be used for version control & development.
 We will be using the below hierarchy:
