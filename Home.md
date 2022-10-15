@@ -6,7 +6,7 @@
 On this page, you will find details about:
  - [Project Goals](https://github.com/ishwargov/PlexShare/wiki#project-goals)
  - [Current Processes / Workflows / Guidelines (including Source Depot maintenance)](https://github.com/ishwargov/PlexShare/wiki#workflows)
- - [Project Management Details](https://github.com/ishwargov/PlexShare/wiki#project-management-details)
+ - [Project Management Details](https://github.com/ishwargov/PlexShare/wiki#project-management)
 
 ## Project Goals
 As mentioned in the introduction, the end goal of the project is to develop a fully functional lab session monitoring application. To achieve this, multiple teams have been formed, each tasked with creating a specific module core to the project:
@@ -43,20 +43,23 @@ We will be using the below hierarchy:
 In particular:
 ### Team Members
  - Fork the repository of their respective team leads.
- - Create an issue in their lead's repository for every feature implementation, if possible.
- - Make pull requests (PRs) in their lead's repository, associated with any correspondingly defined issues.
+ - Make pull requests (PRs) in their lead's repository, associated with their feature implementations / modifications.
  - Perform *sufficient unit testing* before making PRs.
 
 ### Team Leads
  - Fork the main repository.
  - Review code before accepting PRs from fellow team members.
- - Create an issue in the main repository for every feature implementation, if possible.
- - Make pull requests (PRs) in the main repository, associated with any correspondingly defined issues.
+ - Make pull requests (PRs) in the main repository, associated with new feature implementations / modifications.
  - Perform *sufficient regression testing* before making PRs.
 
 ### Leadership
  - Review code before accepting PRs from fellow team leads (and make final decisions).
+ - Perform E2E testing.
 
-## Project Management Details
+## Project Management
 
-[Azure Boards](https://dev.azure.com/IIT-PKD/Software-Engineering)
+[Link to our project's Azure Boards page](https://dev.azure.com/IIT-PKD/Software-Engineering)
+
+ - We will be using Azure Boards to keep track of the project's various tasks and deadlines. Each module team is assigned an *epic* (main objective), under which child *tasks* (actual work items) are created. 
+ - All members are added to the Azure Boards project titled 'Software-Engineering' as *Project Contributors*. Anyone can define tasks for themselves (or other people), although it is primarily the lead's responsibility to define tasks and distribute them among their team members. A deadline or an estimated time of completion can also be added to these tasks.
+ - The [main repository](https://github.com/ishwargov/PlexShare) is linked to Azure Boards. Upon a commit / pull request, *link* it to the relevant task defined in Azure Boards.
