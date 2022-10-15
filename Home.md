@@ -34,6 +34,8 @@ iv)  Fine-tuning, testing & finalisation of code.
 [GitHub](https://github.com/) will be used for version control & development.
 We will be using the below hierarchy:
 
+![CS5617_Project_Wiki_Hierarchy](https://user-images.githubusercontent.com/67233931/195970392-aaff0c46-9611-495c-bdce-beb1257883fd.png)
+
  - The [main repository](https://github.com/ishwargov/PlexShare) is maintained by the **Leadership Team**.
  - The repositories immediately down the hierarchy are *direct* forks of the main repository and are maintained by **team leads**.
  - The repositories further down are *direct forks* of the team leads' repositories and are maintained by the corresponding **team members**.
