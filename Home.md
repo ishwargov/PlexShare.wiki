@@ -56,10 +56,14 @@ In particular:
  - Review code before accepting PRs from fellow team leads (and make final decisions).
  - Perform E2E testing.
 
+### Coding Guidelines
+Some useful links for coding conventions, best practices, etc.
+ - 
+
 ## Project Management
 
 [Link to our project's Azure Boards page](https://dev.azure.com/IIT-PKD/Software-Engineering)
 
  - We will be using Azure Boards to keep track of the project's various tasks and deadlines. Each module team is assigned an *epic* (main objective), under which child *tasks* (actual work items) are created. 
- - All members are added to the Azure Boards project titled 'Software-Engineering' as *Project Contributors*. Anyone can define tasks for themselves (or other people), although it is primarily the lead's responsibility to define tasks and distribute them among their team members. A deadline or an estimated time of completion can also be added to these tasks.
+ - All members are added to the Azure Boards project titled 'Software-Engineering' as *Project Contributors*. Anyone can define tasks for themselves (or other people), although it is primarily the responsibility of the team lead to define tasks and distribute them among their team members. A deadline or an estimated time of completion can also be added to these tasks after discussion with the leads / the leadership.
  - The [main repository](https://github.com/ishwargov/PlexShare) is linked to Azure Boards. Upon a commit / pull request, *link* it to the relevant task defined in Azure Boards.
