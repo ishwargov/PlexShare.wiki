@@ -67,6 +67,7 @@ Some useful links for coding conventions, best practices, etc:
  - [C# Coding Conventions - Microsoft](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
  - [Another doc on C# Conventions](https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md)
  - [Trace Class](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.trace?view=net-6.0)
+ - [Garbage Collector Memory Optimisation using IDisposable interface (thanks Mayank!)](https://dotnettutorials.net/lesson/garbage-collector/)
  - [GitHub PRs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
 ## Project Management
