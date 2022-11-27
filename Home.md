@@ -31,9 +31,9 @@ iv)  Fine-tuning, testing & finalisation of code.
 ```
 
  - Phase (i)   - Completed (you can find detailed specs [here](https://github.com/ishwargov/PlexShare/tree/main/specs))
- - Phase (ii)  - In Progress (ETC: end of October, 2022)
- - Phase (iii) - Upcoming (ETC: early November, 2022)
- - Phase (iv)  - Upcoming (ETC: mid November, 2022)
+ - Phase (ii)  - Completed
+ - Phase (iii) - Completed
+ - Phase (iv)  - Completed (minor tweaks may be made in the run up to the demo)
 
 ## Workflows + Guidelines
 [GitHub](https://github.com/) will be used for version control & development.
